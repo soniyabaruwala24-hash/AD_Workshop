@@ -1,0 +1,8 @@
+public class ElectronicsStore
+{
+    // TODO: List<ElectronicDevice> devices
+    // AddDevice(ElectronicDevice device)
+    // RemoveDevice(ElectronicDevice device)
+    // ShowAllDeviceDetails() — call ShowInfo() for each;
+    //   downcast and call child-specific methods too (Laptop / Smartphone)
+}
