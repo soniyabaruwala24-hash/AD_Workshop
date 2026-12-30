@@ -1,0 +1,16 @@
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.exe
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.deps.json
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.runtimeconfig.json
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.runtimeconfig.dev.json
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.dll
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\bin\Debug\net10.0\VariablesAndDatatypes.pdb
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.AssemblyInfoInputs.cache
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.AssemblyInfo.cs
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.csproj.CoreCompileInputs.cache
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.dll
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\refint\VariablesAndDatatypes.dll
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.pdb
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\VariablesAndDatatypes.genruntimeconfig.cache
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\ref\VariablesAndDatatypes.dll
+C:\WORKSHOP_C#\Week2\VariablesAndDatatypes\obj\Debug\net10.0\Variable.52F13713.Up2Date

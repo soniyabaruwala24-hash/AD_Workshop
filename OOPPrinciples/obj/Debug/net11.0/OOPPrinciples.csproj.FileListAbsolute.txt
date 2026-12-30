@@ -1,0 +1,16 @@
+D:\CSHARP notes\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.exe
+D:\CSHARP notes\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.deps.json
+D:\CSHARP notes\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.runtimeconfig.json
+D:\CSHARP notes\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.runtimeconfig.dev.json
+D:\CSHARP notes\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.dll
+D:\CSHARP notes\OOPPrinciples\bin\Debug\net11.0\OOPPrinciples.pdb
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.AssemblyInfoInputs.cache
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.AssemblyInfo.cs
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.csproj.CoreCompileInputs.cache
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.dll
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\refint\OOPPrinciples.dll
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.pdb
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\OOPPrinciples.genruntimeconfig.cache
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\ref\OOPPrinciples.dll
+D:\CSHARP notes\OOPPrinciples\obj\Debug\net11.0\OOPPrinc.DD51F9E7.Up2Date
